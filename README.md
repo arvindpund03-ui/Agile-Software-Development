@@ -169,3 +169,23 @@ A hospital plans to build an online system for appointment scheduling.
 7. As a Doctor, I want to view appointments so that I can manage my schedule.
 
 8. As a Doctor, I want to update appointment status so that patients can know the appointment status.
+
+## 2. MoSCoW Prioritisation
+
+### Must Have
+- Patient Registration
+- Patient Login
+- Search Doctors
+- Book Appointment
+
+### Should Have
+- View Doctor Availability
+- Doctor View Appointments
+
+### Could Have
+- Cancel Appointment
+- Update Appointment Status
+
+### Won't Have
+- Online Video Consultation
+- Online Medicine Delivery
