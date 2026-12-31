@@ -189,3 +189,21 @@ A hospital plans to build an online system for appointment scheduling.
 ### Won't Have
 - Online Video Consultation
 - Online Medicine Delivery
+
+## 3. Sprint Release Plan
+
+### Sprint 1 (2 Weeks)
+- Patient Registration
+- Patient Login
+- Search Doctors
+- View Doctor Availability
+
+### Sprint 2 (2 Weeks)
+- Book Appointment
+- Cancel Appointment
+- Doctor View Appointments
+
+### Sprint 3 (2 Weeks)
+- Update Appointment Status
+- Testing and Bug Fixing
+- Final System Improvements
