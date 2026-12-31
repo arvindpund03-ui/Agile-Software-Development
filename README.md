@@ -217,3 +217,12 @@ A hospital plans to build an online system for appointment scheduling.
 - Cancel Appointment
 - Doctor View Appointments
 - Basic Appointment Status Update
+
+## 5. Project Roadmap
+
+| Milestone | Duration | Features Delivered |
+|---|---|---|
+| Sprint 1 | Week 1-2 | Patient Registration, Login and Doctor Search |
+| Sprint 2 | Week 3-4 | Appointment Booking, Cancellation and Doctor Schedule |
+| Sprint 3 | Week 5-6 | Appointment Status Update, Testing and Bug Fixing |
+| MVP Launch | End of Week 6 | Release Basic Hospital Appointment Booking System |
