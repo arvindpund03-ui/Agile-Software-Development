@@ -144,3 +144,28 @@ A food delivery startup wants to release a minimum viable mobile app.
 | Sprint 2 | Week 3-4 | Food Ordering and Online Payment |
 | Sprint 3 | Week 5-6 | Order Tracking and Delivery Status |
 | MVP Launch | End of Week 6 | Release Basic Food Delivery App |
+
+# SET C
+
+## Experiment 1: Hospital Appointment Booking System
+
+### Problem Statement
+A hospital plans to build an online system for appointment scheduling.
+
+## 1. Functional User Stories
+
+1. As a Patient, I want to register so that I can create my account.
+
+2. As a Patient, I want to login so that I can access the system.
+
+3. As a Patient, I want to search doctors so that I can find the right doctor.
+
+4. As a Patient, I want to view doctor availability so that I can select a suitable time.
+
+5. As a Patient, I want to book an appointment so that I can consult a doctor.
+
+6. As a Patient, I want to cancel an appointment so that I can cancel when needed.
+
+7. As a Doctor, I want to view appointments so that I can manage my schedule.
+
+8. As a Doctor, I want to update appointment status so that patients can know the appointment status.
