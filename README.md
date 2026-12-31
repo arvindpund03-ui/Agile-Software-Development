@@ -59,3 +59,12 @@ An online learning platform wants to launch a basic version for students and ins
 - Enroll in Courses
 - Watch Video Lectures
 - Basic Instructor Course Upload
+
+## 5. Project Roadmap
+
+| Milestone | Duration | Activities |
+|---|---|---|
+| Planning | Week 1 | Identify requirements and user stories |
+| Sprint 1 | Week 1-2 | Registration, Login and Course Viewing |
+| Sprint 2 | Week 3-4 | Course Enrollment and Video Lectures |
+| MVP Launch | End of Week 4 | Release the basic learning platform |
