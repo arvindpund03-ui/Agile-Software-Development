@@ -107,3 +107,21 @@ A food delivery startup wants to release a minimum viable mobile app.
 | Customer Login | 8 | 7 | 3 | 4 | 4.5 |
 | Update Delivery Status | 7 | 7 | 4 | 4 | 4.5 |
 | Customer Registration | 6 | 5 | 2 | 3 | 4.33 |
+
+## 3. Sprint Release Plan
+
+### Sprint 1 (2 Weeks)
+- Customer Registration
+- Customer Login
+- View Restaurants
+- View Food Items
+
+### Sprint 2 (2 Weeks)
+- Select Food Items
+- Place Order
+- Online Payment
+
+### Sprint 3 (2 Weeks)
+- Track Order
+- Update Delivery Status
+- Testing and Bug Fixing
