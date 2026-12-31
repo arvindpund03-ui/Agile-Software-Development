@@ -135,3 +135,12 @@ A food delivery startup wants to release a minimum viable mobile app.
 - Place Food Order
 - Online Payment
 - Basic Order Tracking
+
+## 5. Project Roadmap
+
+| Milestone | Duration | Features Delivered |
+|---|---|---|
+| Sprint 1 | Week 1-2 | Registration, Login, Restaurants and Food Items |
+| Sprint 2 | Week 3-4 | Food Ordering and Online Payment |
+| Sprint 3 | Week 5-6 | Order Tracking and Delivery Status |
+| MVP Launch | End of Week 6 | Release Basic Food Delivery App |
