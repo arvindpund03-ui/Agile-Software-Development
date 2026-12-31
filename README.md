@@ -95,3 +95,15 @@ A food delivery startup wants to release a minimum viable mobile app.
 
 8. As a Delivery Partner, I want to update delivery status, so that customers can track their orders.
 
+## 2. WSJF Prioritisation
+
+| Feature | Business Value | Time Criticality | Risk Reduction | Job Size | WSJF Score |
+|---|---:|---:|---:|---:|---:|
+| Place Order | 10 | 9 | 5 | 3 | 8.0 |
+| Online Payment | 9 | 8 | 5 | 3 | 7.33 |
+| View Restaurants | 8 | 7 | 3 | 3 | 6.0 |
+| Track Order | 8 | 8 | 4 | 4 | 5.0 |
+| View Food Items | 7 | 6 | 3 | 3 | 5.33 |
+| Customer Login | 8 | 7 | 3 | 4 | 4.5 |
+| Update Delivery Status | 7 | 7 | 4 | 4 | 4.5 |
+| Customer Registration | 6 | 5 | 2 | 3 | 4.33 |
