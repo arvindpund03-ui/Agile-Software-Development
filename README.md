@@ -125,3 +125,13 @@ A food delivery startup wants to release a minimum viable mobile app.
 - Track Order
 - Update Delivery Status
 - Testing and Bug Fixing
+
+## 4. MVP Scope
+
+- Customer Registration and Login
+- View Restaurants
+- View Food Items
+- Add Food Items to Cart
+- Place Food Order
+- Online Payment
+- Basic Order Tracking
