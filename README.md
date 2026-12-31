@@ -50,3 +50,12 @@ An online learning platform wants to launch a basic version for students and ins
 - Watch Video Lectures
 - Download Study Materials
 - Instructor Upload Courses
+
+## 4. MVP Features
+
+- Student Registration
+- Student Login
+- View Available Courses
+- Enroll in Courses
+- Watch Video Lectures
+- Basic Instructor Course Upload
