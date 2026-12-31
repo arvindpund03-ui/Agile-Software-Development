@@ -207,3 +207,13 @@ A hospital plans to build an online system for appointment scheduling.
 - Update Appointment Status
 - Testing and Bug Fixing
 - Final System Improvements
+
+## 4. MVP Scope
+
+- Patient Registration and Login
+- Search Doctors
+- View Doctor Availability
+- Book Appointment
+- Cancel Appointment
+- Doctor View Appointments
+- Basic Appointment Status Update
