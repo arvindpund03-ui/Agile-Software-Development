@@ -68,3 +68,30 @@ An online learning platform wants to launch a basic version for students and ins
 | Sprint 1 | Week 1-2 | Registration, Login and Course Viewing |
 | Sprint 2 | Week 3-4 | Course Enrollment and Video Lectures |
 | MVP Launch | End of Week 4 | Release the basic learning platform |
+
+
+# SET B
+
+## Experiment 1: Food Delivery Mobile Application
+
+### Problem Statement
+A food delivery startup wants to release a minimum viable mobile app.
+
+## 1. User Stories
+
+1. As a Customer, I want to register, so that I can create my account.
+
+2. As a Customer, I want to login, so that I can access the app.
+
+3. As a Customer, I want to view restaurants, so that I can choose a restaurant.
+
+4. As a Customer, I want to view food items, so that I can select food.
+
+5. As a Customer, I want to place an order, so that I can get food delivered.
+
+6. As a Customer, I want to make online payment, so that I can pay for my order.
+
+7. As a Customer, I want to track my order, so that I can know the delivery status.
+
+8. As a Delivery Partner, I want to update delivery status, so that customers can track their orders.
+
