@@ -37,3 +37,16 @@ An online learning platform wants to launch a basic version for students and ins
 ### Won't Have
 - Live Video Classes
 - Online Chat Support
+- ## 3. Sprint Planning
+
+### Sprint 1 (2 Weeks)
+- Student Registration
+- Student Login
+- View Courses
+- Basic User Interface
+
+### Sprint 2 (2 Weeks)
+- Enroll in Courses
+- Watch Video Lectures
+- Download Study Materials
+- Instructor Upload Courses
