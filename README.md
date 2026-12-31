@@ -17,3 +17,23 @@ An online learning platform wants to launch a basic version for students and ins
 6. As a Student, I want to download study materials so that I can study anytime.
 7. As an Instructor, I want to upload courses so that students can learn from them.
 8. As an Instructor, I want to manage course content so that I can update learning materials.
+
+## 2. MoSCoW Prioritisation
+
+### Must Have
+- Student Registration
+- Student Login
+- View Courses
+- Enroll in Courses
+
+### Should Have
+- Watch Video Lectures
+- Instructor Upload Courses
+
+### Could Have
+- Download Study Materials
+- Manage Course Content
+
+### Won't Have
+- Live Video Classes
+- Online Chat Support
