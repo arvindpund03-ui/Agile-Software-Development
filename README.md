@@ -226,3 +226,17 @@ A hospital plans to build an online system for appointment scheduling.
 | Sprint 2 | Week 3-4 | Appointment Booking, Cancellation and Doctor Schedule |
 | Sprint 3 | Week 5-6 | Appointment Status Update, Testing and Bug Fixing |
 | MVP Launch | End of Week 6 | Release Basic Hospital Appointment Booking System |
+
+## 6. WSJF Prioritisation
+| Task | WSJF Score |
+|---|---:|
+| Search Doctors | 10 |
+| Book Appointment | 10 |
+| Patient Registration | 8 |
+| View Doctor Availability | 8 |
+| Patient Login | 7 |
+| Doctor View Appointments | 7 |
+| Cancel Appointment | 6 |
+| Update Appointment Status | 6 |
+| Online Video Consultation | 3 |
+| Online Medicine Delivery | 2 |
