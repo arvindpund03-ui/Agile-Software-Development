@@ -79,3 +79,116 @@ The team commits to 13 story points. This commitment is considered achievable ba
 ### 8. Conclusion
 
 Agile estimation and sprint planning help the team estimate work, divide tasks, assign responsibilities and manage time effectively. Sprint 1 focuses on developing the basic features of the Online Library Management System.
+
+
+## Set B – Food Delivery Mobile Application
+
+### 1. User Stories
+
+1. **User Registration:** As a customer, I want to register an account so that I can use the food delivery application.
+2. **User Login:** As a customer, I want to log in so that I can access my account.
+3. **Browse Restaurants:** As a customer, I want to browse restaurants so that I can select my preferred restaurant.
+4. **View Food Menu:** As a customer, I want to view the food menu so that I can choose food items.
+5. **Add to Cart:** As a customer, I want to add food items to my cart so that I can order multiple items.
+6. **Place Order:** As a customer, I want to place an order so that food can be delivered to my address.
+7. **Online Payment:** As a customer, I want to pay online so that I can complete my order payment.
+8. **Track Order:** As a customer, I want to track my order so that I know its delivery status.
+
+### 2. Story Point Estimation Using Planning Poker
+
+The team uses Fibonacci numbers (1, 2, 3, 5, 8, 13) for estimation.
+
+| User Story | Story Points |
+|---|---:|
+| User Registration | 3 |
+| User Login | 3 |
+| Browse Restaurants | 5 |
+| View Food Menu | 3 |
+| Add to Cart | 5 |
+| Place Order | 8 |
+| Online Payment | 8 |
+| Track Order | 5 |
+
+**Planning Poker Process:** Each team member estimates the complexity of user stories independently. The team discusses different estimates and agrees on the final story points.
+
+### 3. Sprint 1 Backlog
+
+**Sprint Duration:** 2 Weeks (10 Working Days)
+
+Selected stories based on priority and estimated capacity:
+
+| User Story | Priority | Story Points |
+|---|---|---:|
+| User Registration | High | 3 |
+| User Login | High | 3 |
+| Browse Restaurants | High | 5 |
+| View Food Menu | High | 3 |
+| **Total** | | **14** |
+
+### 4. Sprint Goal
+
+The goal of Sprint 1 is to develop basic customer registration and login functionality and allow customers to browse restaurants and view available food menus.
+
+### 5. Task Breakdown and Responsibility Assignment
+
+| User Story | Tasks | Assigned To |
+|---|---|---|
+| User Registration | Design registration form | Student A |
+| User Registration | Develop registration functionality | Student A |
+| User Registration | Validate and test registration | Student B |
+| User Login | Design login page | Student B |
+| User Login | Develop login functionality | Student B |
+| User Login | Test login validation | Student C |
+| Browse Restaurants | Design restaurant listing page | Student C |
+| Browse Restaurants | Develop restaurant browsing functionality | Student C |
+| Browse Restaurants | Test restaurant listing | Student A |
+| View Food Menu | Design food menu interface | Student A |
+| View Food Menu | Develop menu display functionality | Student B |
+| View Food Menu | Test food menu | Student C |
+
+### 6. Sprint Capacity Calculation
+
+**Assumptions:**
+- Team Members = 3
+- Sprint Duration = 10 Working Days
+- Working Hours per Day = 5
+
+Sprint Capacity = Team Members × Working Days × Hours per Day
+
+Sprint Capacity = 3 × 10 × 5
+
+**Sprint Capacity = 150 Hours**
+
+The team commits to 14 story points for Sprint 1.
+
+### 7. Task Time Estimation
+
+| Task | Estimated Hours |
+|---|---:|
+| Design Registration Form | 8 |
+| Develop Registration Functionality | 12 |
+| Validate and Test Registration | 6 |
+| Design Login Page | 6 |
+| Develop Login Functionality | 10 |
+| Test Login Validation | 6 |
+| Design Restaurant Listing Page | 8 |
+| Develop Restaurant Browsing | 12 |
+| Test Restaurant Listing | 6 |
+| Design Food Menu Interface | 6 |
+| Develop Menu Display | 10 |
+| Test Food Menu | 5 |
+| **Total** | **95 Hours** |
+
+The total estimated work is 95 hours, which is within the team's sprint capacity of 150 hours. Therefore, the team can complete the selected Sprint 1 backlog.
+
+### 8. Expected Output
+
+- Customers can register and log in.
+- Customers can browse restaurants.
+- Customers can view available food menus.
+- The selected Sprint 1 backlog is completed.
+
+### 9. Conclusion
+
+Agile estimation and sprint planning help the team prioritize tasks, estimate effort and assign responsibilities. Sprint 1 focuses on developing the basic features of the Food Delivery Mobile Application.
+
