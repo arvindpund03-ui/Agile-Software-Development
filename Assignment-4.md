@@ -192,3 +192,250 @@ The total estimated work is 95 hours, which is within the team's sprint capacity
 
 Agile estimation and sprint planning help the team prioritize tasks, estimate effort and assign responsibilities. Sprint 1 focuses on developing the basic features of the Food Delivery Mobile Application.
 
+Set C – Hospital Appointment Booking System
+
+1. User Stories
+
+Patient Module
+
+Patient Registration: As a patient, I want to register an account so that I can access the hospital appointment system.
+
+Patient Login: As a patient, I want to log in so that I can manage my appointments.
+
+Search Doctors: As a patient, I want to search doctors by name or specialization so that I can find the right doctor.
+
+View Doctor Availability: As a patient, I want to view doctor availability so that I can select a suitable appointment time.
+
+Book Appointment: As a patient, I want to book an appointment so that I can consult a doctor.
+
+Cancel Appointment: As a patient, I want to cancel an appointment so that I can manage my schedule.
+
+Doctor Module
+
+View Appointments: As a doctor, I want to view patient appointments so that I can manage my schedule.
+
+Update Appointment Status: As a doctor, I want to update appointment status so that patients can know the current status.
+
+2. Story Point Estimation Using Planning Poker
+
+The team uses Fibonacci numbers (1, 2, 3, 5, 8, 13) to estimate the complexity of user stories.
+
+User Story
+
+Story Points
+
+Patient Registration
+
+5
+
+Patient Login
+
+3
+
+Search Doctors
+
+5
+
+View Doctor Availability
+
+3
+
+Book Appointment
+
+8
+
+Cancel Appointment
+
+3
+
+Doctor View Appointments
+
+5
+
+Update Appointment Status
+
+3
+
+Planning Poker Process: All team members estimate each user story independently using Fibonacci numbers. After discussion, the team agrees on the final story point value.
+
+3. Sprint 1 Backlog
+
+Sprint Duration: 2 Weeks (10 Working Days)
+
+Selected stories:
+
+User Story
+
+Priority
+
+Story Points
+
+Patient Registration
+
+High
+
+5
+
+Patient Login
+
+High
+
+3
+
+Search Doctors
+
+High
+
+5
+
+Total
+
+
+
+13
+
+4. Sprint Goal
+
+The goal of Sprint 1 is to develop patient registration and login functionality and allow patients to search for doctors in the Hospital Appointment Booking System.
+
+5. Task Breakdown and Responsibility Assignment
+
+User Story
+
+Tasks
+
+Assigned To
+
+Patient Registration
+
+Design registration form
+
+Student A
+
+Patient Registration
+
+Develop registration functionality
+
+Student A
+
+Patient Registration
+
+Validate and test patient details
+
+Student B
+
+Patient Login
+
+Design login page
+
+Student B
+
+Patient Login
+
+Develop login functionality
+
+Student B
+
+Patient Login
+
+Test login validation
+
+Student C
+
+Search Doctors
+
+Design doctor search interface
+
+Student C
+
+Search Doctors
+
+Develop doctor search functionality
+
+Student C
+
+Search Doctors
+
+Test search results
+
+Student A
+
+6. Sprint Capacity Calculation
+
+Assumptions:
+
+Team Members = 3
+
+Sprint Duration = 10 Working Days
+
+Working Hours per Day = 5
+
+Sprint Capacity = Team Members × Working Days × Hours per Day
+
+Sprint Capacity = 3 × 10 × 5
+
+Sprint Capacity = 150 Hours
+
+The team commits to 13 story points for Sprint 1.
+
+7. Task Time Estimation
+
+Task
+
+Estimated Hours
+
+Design Registration Form
+
+8
+
+Develop Registration Functionality
+
+15
+
+Validate and Test Registration
+
+7
+
+Design Login Page
+
+6
+
+Develop Login Functionality
+
+12
+
+Test Login Validation
+
+6
+
+Design Doctor Search Interface
+
+8
+
+Develop Doctor Search Functionality
+
+15
+
+Test Doctor Search Results
+
+8
+
+Total
+
+85 Hours
+
+The total estimated work is 85 hours, which is within the team's sprint capacity of 150 hours. Therefore, the team can complete the selected Sprint 1 backlog.
+
+8. Expected Output
+
+Patients can register and log in.
+
+Patients can search for doctors.
+
+The selected Sprint 1 backlog is completed.
+
+Basic patient module functionality is developed.
+
+9. Conclusion
+
+Agile estimation and sprint planning help the team estimate work, prioritize user stories and assign responsibilities. Sprint 1 focuses on developing basic patient access and doctor search functionality in the Hospital Appointment Booking System.
